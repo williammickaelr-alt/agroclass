@@ -1,1 +1,52 @@
-schema.md
+schema.
+# Banco de Dados - AgroClass
+
+## Versão
+0.1
+
+---
+
+# Tabela: cargas
+
+| Campo | Tipo | Obrigatório |
+|--------|------|-------------|
+| id | UUID | Sim |
+| ordem_carregamento | Texto | Sim |
+| placa | Texto | Sim |
+| motorista | Texto | Sim |
+| comprador | Texto | Sim |
+| produtor | Texto | Sim |
+| trading | Texto | Sim |
+| produto | Texto | Sim |
+| origem | Texto | Sim |
+| destino | Texto | Sim |
+| peso_bruto | Decimal | Sim |
+| tara | Decimal | Sim |
+| peso_liquido | Decimal | Calculado |
+| status | Texto | Sim |
+| data_entrada | Data/Hora | Sim |
+
+---
+
+# Status possíveis
+
+- AGUARDANDO_CHEGADA
+- AGUARDANDO_CLASSIFICACAO
+- EM_CLASSIFICACAO
+- CLASSIFICADA
+- AGUARDANDO_NOTA
+- CARREGANDO
+- FINALIZADA
+- CANCELADA
+
+---
+
+# Próximas tabelas
+
+- classificacoes
+- laudos
+- tradings
+- compradores
+- produtores
+- motoristas
+- usuarios
